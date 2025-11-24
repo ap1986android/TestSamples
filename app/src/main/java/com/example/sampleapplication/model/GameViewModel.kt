@@ -21,7 +21,7 @@ class GameViewModel(
             if (result.isSuccess) {
                 _games.value = result.getOrNull()
             } else {
-                _error.value = result.exceptionOrNull()?.message ?: "Error loading games"
+                _error.value = result.exceptionOrNull()?.message ?: "loading games"
             }
         }
     }
