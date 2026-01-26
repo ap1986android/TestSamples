@@ -2,7 +2,7 @@ name: Generate Debug APK
 
 on:
   push:
-    branches: [ main ]
+    branches: [ master ]
   pull_request:
 
 jobs:
